@@ -26,7 +26,7 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
 
   * If for some reason you are concerned about the status of a job on the cluster (taking a long time.. suspect something crashed? .. stuck in queue? .. etc.), you can check on the status of your job in a number of different ways:
 
-       1) you can ssh into the cluster and check the queue list
+       1) You can ssh into the cluster and check the queue list
           open a new terminal window and run:
           ```
           ssh yourUsername@login-hpc.rcc.mcw.edu
