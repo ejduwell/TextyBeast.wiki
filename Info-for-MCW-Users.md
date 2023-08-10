@@ -36,6 +36,7 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
           or by looking for jobs listed under your username.
 
        2) You can also have the SLURM cluster send you email notifications when your job starts and finishes.
+          (You probably already did this in the installation process)
 
           - To configure this, you must edit the file [textyBeast_v1_slurm.sh](https://github.com/ejduwell/TextyBeast/blob/main/textyBeast_v1_slurm.sh) located in the main TextyBeast directory wherever you installed it on the cluster.
 
