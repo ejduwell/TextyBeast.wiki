@@ -20,6 +20,20 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
 
   * That will be at `/scratch/g/<enterYourAccountName>`
 
+## Checking Job Status of Jobs on Cluster:
+
+  * If for some reason you are concerned about the status of a job on the cluster (taking a long time.. suspect something crashed? .. stuck in queue? .. etc.), you can check on the status of your job in a number of different ways:
+       1) you can ssh into the cluster and check the queue list
+          open a new terminal window and run:
+          ```
+          ssh yourUsername@login-hpc.rcc.mcw.edu
+          squeue
+          ```
+          This should list the status of jobs either running or in the queue.
+
+          You can find your job on the list either by the job number (textyBeast announces these in the command line output)
+          or by looking for jobs listed under your username.
+
 ## RCC Cluster Page:
 
 The research computing team at MCW has an internal webpage which has a lot of generally useful info if you are new to using the high performance computing resources at MCW. A link to their page is listed below:
