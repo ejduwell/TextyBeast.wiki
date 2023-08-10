@@ -34,4 +34,7 @@
        * [Data Output for Video Lecture Jobs](https://github.com/ejduwell/TextyBeast/wiki/Output-Directories#jobtype-vl-video-lecture-jobs)
        * [Data Output for Speaker Diarization Jobs](https://github.com/ejduwell/TextyBeast/wiki/Output-Directories#jobtype-di-speaker-diarization-jobs)
   * [Parameters](https://github.com/ejduwell/TextyBeast/wiki/Parameters)
+  * [Job Workflow](https://github.com/ejduwell/TextyBeast/wiki/Job-Workflow)
+       * [Video Lecture Job Workflow](https://github.com/ejduwell/TextyBeast/wiki/Job-Workflow#video-lecture)
+       * [Speaker Diarization Job Workflow](https://github.com/ejduwell/TextyBeast/wiki/Job-Workflow#speaker-diarization)
 ---
