@@ -4,6 +4,12 @@ This page contains information which may be useful for users at The Medical Coll
 
 ## RCC Cluster Hostname:
 
+* If you are an MCW user wishing to run an instance of TextyBeast on the computing cluster, you may be wondering what the cluster' s hostname/ip is ...
+
+* The hostname for the primary SLURM cluster is: login-hpc.rcc.mcw.edu
+
+* This is what you must enter in the install process when when the 
+
 ## RCC Cluster Page:
 
 The research computing team at MCW has an internal webpage which has a lot of generally useful info if you are new to using the high performance computing resources at MCW. A link to their page is listed below:
