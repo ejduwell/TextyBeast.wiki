@@ -24,8 +24,9 @@
 > 
 ***
 
-## Pages:
+## Quick Page Links:
   * [Home](https://github.com/ejduwell/TextyBeast/wiki/TextyBeast-Wiki-Home)
+  * [Installation](https://github.com/ejduwell/TextyBeast#installation)
   * [README.md](https://github.com/ejduwell/TextyBeast#readme)
   * [Code](https://github.com/ejduwell/TextyBeast)
   * [Data Output](https://github.com/ejduwell/TextyBeast/wiki/Output-Directories)
