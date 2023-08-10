@@ -6,11 +6,19 @@ This page contains information which may be useful for users at The Medical Coll
 
 If you are an MCW user wishing to run an instance of TextyBeast on the Research Computing Cluster:
 
-* Install instructions to run jobs on the cluster only are [here](https://github.com/ejduwell/TextyBeast#for-running-jobs-on-remote-slurm-cluster-only).
+  * Install instructions to run jobs on the cluster only are [here](https://github.com/ejduwell/TextyBeast#for-running-jobs-on-remote-slurm-cluster-only).
 
-* Install instructions to run jobs on the cluster and locally are [here](https://github.com/ejduwell/TextyBeast#to-be-able-to-run-jobs-locally-and-on-remote-slurm-cluster).
+  * Install instructions to run jobs on the cluster and locally are [here](https://github.com/ejduwell/TextyBeast#to-be-able-to-run-jobs-locally-and-on-remote-slurm-cluster).
 
-* The hostname for the primary SLURM cluster is: login-hpc.rcc.mcw.edu
+  * When you reach the install step where you run setup.sh you will be asked to enter a username and hostname for the cluster
+
+  * The username should be your MCW username 
+
+  * The hostname for the primary SLURM cluster is: login-hpc.rcc.mcw.edu
+
+  * I recommend setting the the remote installation directory to somewhere within your scratch directory on the cluster.
+
+  * That will be at `/scratch/g/<enterYourAccountName>`
 
 ## RCC Cluster Page:
 
