@@ -1,0 +1,11 @@
+# Useful Info for MCW Users:
+
+This page contains information which may be useful for users at The Medical College of Wisconsin
+
+## RCC Cluster Hostname:
+
+## RCC Cluster Page:
+
+The research computing team at MCW has an internal webpage which has a lot of generally useful info if you are new to using the high performance computing resources at MCW. A link to their page is listed below:
+
+* [MCW Cluster Quickstart Page](https://docs.rcc.mcw.edu/user-guide/quickstart/) (Note: you may need to be on MCW's network or have a VPN to view...)
