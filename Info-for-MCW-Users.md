@@ -71,5 +71,7 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
 ## RCC Cluster Page:
 
 The research computing team at MCW has an internal webpage which has a lot of generally useful info if you are new to using the high performance computing resources at MCW. A link to their page is listed below:
+(Note: you may need to be on MCW's network or have a VPN to view...)
 
-* [MCW Cluster Quickstart Page](https://docs.rcc.mcw.edu/user-guide/quickstart/) (Note: you may need to be on MCW's network or have a VPN to view...)
+* [RCC Home Page](https://docs.rcc.mcw.edu/)
+* [MCW Cluster Quickstart Page](https://docs.rcc.mcw.edu/user-guide/quickstart/) 
