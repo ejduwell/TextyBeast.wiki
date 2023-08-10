@@ -35,7 +35,15 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
           You can find your job on the list either by the job number (textyBeast announces these in the command line output)
           or by looking for jobs listed under your username.
 
-       2) You can also have the SLURM cluster send you email notifications when your job starts and finishes.
+       2) Alternatively: you can also access the cluster via a web-based-gui at https://ondemand.rcc.mcw.edu/ when you are on or vpn-ed into 
+          MCW's network.
+          - there is a 'Jobs' tab at the top of the OnDemand dashboard where you can check the status of your jobs
+          - from the OnDemand dashboard page you can also use the 'Files' tab to navigate to your installation.
+          - within the 'Files' navigator, there is a handy button near the top that says '>_Open in Terminal'
+          - clicking that button will open a web-based terminal emulator 
+          - there you can run `squeue` to get the status of your job like above.
+
+       3) You can also have the SLURM cluster send you email notifications when your job starts and finishes.
           (You probably already did this in the installation process)
 
           - To configure this, you must edit the files [textyBeast_v1_slurm.sh](https://github.com/ejduwell/TextyBeast/blob/main/textyBeast_v1_slurm.sh) and [pyAnWhsp_v1_slurm.sh](https://github.com/ejduwell/TextyBeast/blob/main/pyAnWhsp_v1_slurm.sh) located in the main TextyBeast directory wherever you installed it on the cluster.
@@ -57,8 +65,6 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
             ```
           - set the `--mail-type` option equal to ALL and the `--mail-user` option equal to your MCW email address. This will tell the
             cluster to send you an email when your job starts and finishes.
-
-           
 
 ## RCC Cluster Page:
 
