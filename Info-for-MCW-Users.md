@@ -20,9 +20,10 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
 
   * That will be at `/scratch/g/<enterYourAccountName>`
 
-## Checking Job Status of Jobs on Cluster:
+## Checking the Status of Jobs on Cluster:
 
   * If for some reason you are concerned about the status of a job on the cluster (taking a long time.. suspect something crashed? .. stuck in queue? .. etc.), you can check on the status of your job in a number of different ways:
+
        1) you can ssh into the cluster and check the queue list
           open a new terminal window and run:
           ```
@@ -33,6 +34,30 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
 
           You can find your job on the list either by the job number (textyBeast announces these in the command line output)
           or by looking for jobs listed under your username.
+
+       2) You can also have the SLURM cluster send you email notifications when your job starts and finishes.
+
+          - To configure this, you must edit the file [textyBeast_v1.slurm](https://github.com/ejduwell/TextyBeast/blob/main/textyBeast_v1.slurm) located in the main TextyBeast directory wherever you installed it on the cluster.
+
+          - At the very top of this file under a commented header that reads `SLURM JOB INFO PARAMETERS` you should see a list of options all listed after `#SBATCH`:
+            ```
+            # SLURM JOB INFO PARAMETERS
+            # ====================================================
+            #SBATCH --job-name=dtaScrape
+            #SBATCH --ntasks=1
+            #SBATCH --mem-per-cpu=10gb
+            #SBATCH --time=01:25:00
+            #SBATCH --account=tark
+            ##SBATCH --qos=dev
+            #SBATCH --partition=gpu
+            #SBATCH --gres=gpu:1
+            #SBATCH --mail-type=ALL
+            #SBATCH --mail-user=eduwell@mcw.edu
+            ```
+          - set the `--mail-type` option equal to ALL and the `--mail-user` option equal to your MCW email address. This will tell the
+            cluster to send you an email when your job starts and finishes.
+
+           
 
 ## RCC Cluster Page:
 
