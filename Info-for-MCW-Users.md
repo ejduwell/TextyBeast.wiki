@@ -2,9 +2,11 @@
 
 This page contains information which may be useful for users at The Medical College of Wisconsin
 
-## RCC Cluster Hostname:
+## MCW RCC Cluster Info:
 
-* If you are an MCW user wishing to run an instance of TextyBeast on the computing cluster, you may be wondering what the cluster' s hostname/ip is ...
+If you are an MCW user wishing to run an instance of TextyBeast on the computing cluster:
+
+* Install instructions to run jobs on the cluster only are [here](https://github.com/ejduwell/TextyBeast#for-running-jobs-on-remote-slurm-cluster-only)
 
 * The hostname for the primary SLURM cluster is: login-hpc.rcc.mcw.edu
 
