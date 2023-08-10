@@ -3,6 +3,6 @@
 
 ## Pages:
   * [Home](https://github.com/ejduwell/TextyBeast/wiki)
-  * [README](https://github.com/ejduwell/TextyBeast/wiki/README)
+  * [README.md](https://github.com/ejduwell/TextyBeast#readme)
   * [Code](https://github.com/ejduwell/TextyBeast)
 ---
