@@ -26,8 +26,9 @@
 
 ## Quick Page Links:
   * [Home](https://github.com/ejduwell/TextyBeast/wiki/TextyBeast-Wiki-Home)
-  * [Installation](https://github.com/ejduwell/TextyBeast#installation)
   * [README.md](https://github.com/ejduwell/TextyBeast#readme)
+       * [Installation](https://github.com/ejduwell/TextyBeast#installation)
+       * [Usage](https://github.com/ejduwell/TextyBeast#usage)
   * [Code](https://github.com/ejduwell/TextyBeast)
   * [TextyBeast Repository Directory Structure](https://github.com/ejduwell/TextyBeast/wiki/TextyBeast-Repository-Directory-Structure)
   * [Data Output](https://github.com/ejduwell/TextyBeast/wiki/Output-Directories)
