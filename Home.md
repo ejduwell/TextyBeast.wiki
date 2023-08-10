@@ -1,5 +1,7 @@
 # Welcome to the TextyBeast wiki!
+***
 
-Pages:
--------------------------------------------------------------
-[README](https://github.com/ejduwell/TextyBeast/wiki/README)
+## Pages:
+  * [Home](https://github.com/ejduwell/TextyBeast/wiki)
+  * [README](https://github.com/ejduwell/TextyBeast/wiki/README)
+---
