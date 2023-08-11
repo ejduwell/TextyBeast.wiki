@@ -41,4 +41,5 @@
   * [Job Workflow](https://github.com/ejduwell/TextyBeast/wiki/Job-Workflow)
        * [Video Lecture Job Workflow](https://github.com/ejduwell/TextyBeast/wiki/Job-Workflow#video-lecture)
        * [Speaker Diarization Job Workflow](https://github.com/ejduwell/TextyBeast/wiki/Job-Workflow#speaker-diarization)
+  * [Useful Info for MCW Users](https://github.com/ejduwell/TextyBeast/wiki/Info-for-MCW-Users)
 ---
