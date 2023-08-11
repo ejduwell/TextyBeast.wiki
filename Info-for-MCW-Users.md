@@ -67,6 +67,10 @@ If you are an MCW user wishing to run an instance of TextyBeast on the Research 
             ```
           - set the `--mail-type` option equal to ALL and the `--mail-user` option equal to your MCW email address. This will tell the
             cluster to send you an email when your job starts and finishes.
+   
+   * If you need to cancel a job, you can do so by ssh-ing in and running `scancel yourJob#`
+
+   * Can also cancel via the terminal emulator or Jobs tab in the OnDemand gui linked above
 
 ## RCC Cluster Page:
 
